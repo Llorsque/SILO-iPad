@@ -1,1 +1,1 @@
-# SILO-iPad
+# SILO-6

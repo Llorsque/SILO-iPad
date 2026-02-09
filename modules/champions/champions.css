@@ -1,0 +1,30 @@
+/* champions.css
+   Scoped styles for module "champions".
+   IMPORTANT: Always prefix with .mod--champions to avoid affecting other modules.
+   Example:
+     .mod--champions .myClass { ... }
+*/
+
+.mod--champions .ms{ display:flex; flex-direction:column; gap:8px; }
+.mod--champions .ms__chips{ display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+.mod--champions .ms__chip,
+.mod--champions .ms__clear{ border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.06); color:inherit; padding:6px 10px; border-radius:999px; cursor:pointer; }
+.mod--champions .ms__clear{ opacity:0.9; }
+
+.mod--champions .ms__actions{ display:flex; gap:8px; padding:8px; border-bottom:1px solid rgba(255,255,255,0.08); }
+.mod--champions .ms__action{ border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.06); color:inherit; padding:6px 10px; border-radius:10px; cursor:pointer; }
+
+.mod--champions .ms__item{ display:flex; gap:10px; align-items:center; }
+.mod--champions .ms__check{ width:18px; text-align:center; opacity:0.9; }
+.mod--champions .ms__item--on{ background:rgba(82,232,232,0.12); }
+
+/* Medal overview: neatly aligned cards next to each other */
+.mod--champions .medalSummaryWrap{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+.mod--champions .medalCard{ border:1px solid rgba(255,255,255,0.16); border-radius:16px; padding:12px; }
+
+/* Results table: always show clear table borders */
+.mod--champions .dataTable{ width:100%; border-collapse:collapse; border:1px solid rgba(255,255,255,0.16); border-radius:16px; overflow:hidden; }
+.mod--champions .dataTable th,
+.mod--champions .dataTable td{ border-bottom:1px solid rgba(255,255,255,0.10); padding:10px 12px; vertical-align:top; }
+.mod--champions .dataTable th{ border-bottom:1px solid rgba(255,255,255,0.16); }
+.mod--champions .dataTable tr:last-child td{ border-bottom:none; }
